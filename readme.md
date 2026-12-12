@@ -59,7 +59,7 @@ Minimalist, low-RAM Wayland desktop rice built around **mangoWM** and **Noctalia
 | :--- | :--- | :--- | :--- |
 | `Super + Return` | Terminal (`Kitty`) | `Super + Q` | Close window |
 | `Super + Space` | Launcher (`Noctalia`) | `Super + F` / `D` | Fullscreen / Floating |
-| `Super + E` | Files (`Dolphin`) | `Super + N` | Dwindle layout |
+| `Super + E` | Files (`Dolphin`) |  |
 | `Super + T` | Editor (`Zed`) | `Alt + Tab` | Overview |
 | `Super + W` | Browser (`Zen`) | `Super + Arrows` | Focus window |
 | `Super + G` | `Liner` (`Shelly`) | `Super + Shift + Arrows` | Swap window |
