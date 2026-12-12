@@ -53,6 +53,7 @@ Minimalist, low-RAM Wayland desktop rice built around **mangoWM** and **Noctalia
   cd ~/.konataWM
   stow mango kitty zed fish starship
   ```
+* **Liner:** Launched via Shelly AppImage manager — check out [Liner on GitHub](https://github.com/tryliner/desktop).
 ## Keybindings
 | Apps & System | Action | Windows & Workspaces | Action |
 | :--- | :--- | :--- | :--- |
