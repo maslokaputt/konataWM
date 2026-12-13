@@ -32,7 +32,7 @@ Minimalist, low-RAM Wayland desktop rice built around **mangoWM** and **Noctalia
 
 1. **Clone the repository into your home directory:**
    ```bash
-   git clone [https://github.com/maslokaputt/konataWM.git](https://github.com/maslokaputt/konataWM.git) ~/.konataWM
+   git clone https://github.com/maslokaputt/konataWM.git ~/.konataWM
    cd ~/.konataWM
    
 2. **Run the installer script:**
